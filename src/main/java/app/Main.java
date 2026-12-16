@@ -8,6 +8,7 @@ import timing.TransitionTimingConfig;
 
 import java.io.IOException;
 import java.io.PrintStream;
+import java.util.Random;
 import java.nio.file.Path;
 import java.time.Duration;
 import java.util.HashSet;
@@ -24,7 +25,8 @@ import java.util.Set;
  */
 public final class Main {
 
-    private static final long DEFAULT_SEED = 2026L;
+    //private static final long DEFAULT_SEED = 2026L;
+    private static final long DEFAULT_SEED = new Random().nextLong();
     private static final double DEFAULT_SCALE = 1.0;
     private static final int DEFAULT_TARGET = 200;
     private static final Duration DEFAULT_EXECUTION_TIMEOUT = Duration.ofSeconds(60);
